@@ -1,6 +1,6 @@
 cask "scribe" do
-  version "1.0.6"
-  sha256 "3f3d137d698c861ed76f32a5faf5750869edd3e0e91ece5d813b65d8e68687b8"
+  version "1.0.7"
+  sha256 "c029422ca88837f6fb13d7ec4ada97723dad4711dfe182baf3a1ff39c1e0b13c"
 
   url "https://github.com/yifanzz/homebrew-tap/releases/download/scribe-v#{version}/Scribe-#{version}.zip",
       verified: "github.com/yifanzz/homebrew-tap/"
